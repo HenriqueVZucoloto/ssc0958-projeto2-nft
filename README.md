@@ -14,6 +14,7 @@ O objetivo foi aplicar os conceitos do Seminário I, desenvolvendo um contrato q
 * **Ethereum (Sepolia)**: Rede de testes utilizada para o deploy.
 * **OpenZeppelin**: Biblioteca de contratos auditados (ERC721, Ownable) para segurança.
 * **Remix IDE**: Ambiente de desenvolvimento para compilação e deploy.
+* **MetaMask**: Carteira digital para gerenciamento de conta e assinatura de transações.
 * **IPFS (Pinata)**: Armazenamento descentralizado dos metadados (imagem e JSON).
 * **Etherscan**: Ferramenta de exploração e verificação do contrato na blockchain.
 
